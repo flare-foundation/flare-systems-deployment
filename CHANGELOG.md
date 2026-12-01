@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+# \[Unreleased\]
+
+### Changed
+
+- bumped tee-relay-client to v0.1.0. It pairs with fcc-node and fcc-proxy
+  v0.1.0, and declines an FDC2 instruction it cannot verify instead of dropping
+  it.
+- removed the `console` key from the tee-relay-client logger config. The client
+  ignores it since v0.0.6 and logs to standard output only.
+
+### Upgrading
+
+- `./populate_config.sh` is required: the tee-relay-client config changes.
+
 # \[[v1.10.0](https://github.com/flare-foundation/flare-systems-deployment/tree/v1.10.0)\] - 2026-11-16
 
 ### Changed

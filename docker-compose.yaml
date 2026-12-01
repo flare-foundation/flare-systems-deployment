@@ -115,7 +115,7 @@ services:
 
   tee-relay-client:
     <<: *restart-policy
-    image: ghcr.io/flare-foundation/tee-relay-client:v0.0.5@sha256:c1983209df26b3ad9c8584dbea64d78e777470ba8a47dab2253b24feb3edf3a1
+    image: ghcr.io/flare-foundation/tee-relay-client:v0.1.0@sha256:7fc873c230e46b7623e1165b66ba16faff65f26574b3abaf61dcc30ba46355ed
     profiles: [tee]
     environment:
       PRIVATE_KEY: ${SIGNING_PK}
