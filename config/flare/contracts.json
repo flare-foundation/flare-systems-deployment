@@ -12,7 +12,7 @@
   {
     "name": "RNatAccount",
     "contractName": "RNatAccount.sol",
-    "address": "0x79201Fe40781c59d589Bf0CAe55DB0CF082ea53d"
+    "address": "0x5F06f6E07e1D1F2e9cAf4dced8Ca29eD1EBCDB96"
   },
   {
     "name": "EntityManager",
@@ -22,7 +22,7 @@
   {
     "name": "NodePossessionVerifier",
     "contractName": "NodePossessionVerifier.sol",
-    "address": "0x168F316F4f2FEd0AA99C3c73456ed11ba2FF8cB0"
+    "address": "0xB5f77DbfDDc94e683d13A958B03e602F56A49785"
   },
   {
     "name": "VoterRegistry",
@@ -51,13 +51,13 @@
   },
   {
     "name": "Relay",
-    "contractName": "Relay.sol",
+    "contractName": "RelayProxy.sol",
     "address": "0x5A2Eb0cdB4Aa8253924a488A77EdfD24Bb64407f"
   },
   {
     "name": "WNatDelegationFee",
     "contractName": "WNatDelegationFee.sol",
-    "address": "0xb382DC86C06f91ef711703a582D08977b2601726"
+    "address": "0x5A1fDF4e39201Ef847DDcDca1065a9A2BB007600"
   },
   {
     "name": "FtsoInflationConfigurations",
@@ -72,7 +72,7 @@
   {
     "name": "FtsoFeedDecimals",
     "contractName": "FtsoFeedDecimals.sol",
-    "address": "0x3b3711F8c1D5b31f7dda24c23D5f9A00d75cDcae"
+    "address": "0xC4C1B29Db668D40D986B19D06956079D1571baC1"
   },
   {
     "name": "FtsoFeedPublisher",
@@ -88,11 +88,6 @@
     "name": "PollingFoundation",
     "contractName": "PollingFoundation.sol",
     "address": "0xc8294a2335C6c45de827121090ce4Ba9977907D2"
-  },
-  {
-    "name": "PollingFtso",
-    "contractName": "PollingFtso.sol",
-    "address": "0x84e6790c97B48195161f899d3C509711e267B391"
   },
   {
     "name": "ValidatorRewardOffersManager",
@@ -221,8 +216,8 @@
   },
   {
     "name": "FtsoV2",
-    "contractName": "FtsoV2.sol",
-    "address": "0xB18d3A5e5A85C65cE47f977D7F486B79F99D3d32"
+    "contractName": "FtsoV2Proxy.sol",
+    "address": "0x7BDE3Df0624114eDB3A67dFe6753e62f4e7c1d20"
   },
   {
     "name": "PriceSubmitter",
@@ -251,12 +246,237 @@
   },
   {
     "name": "FdcVerification",
-    "contractName": "FdcVerification.sol",
-    "address": "0x9394c7A36b3Da8de1b4F27cdD0a554dA4Fa7132d"
+    "contractName": "FdcVerificationProxy.sol",
+    "address": "0x5C14FE9D73Ab763F4d4a76f334bf7029DDD20Ecc"
   },
   {
     "name": "VoterPreRegistry",
     "contractName": "VoterPreRegistry.sol",
     "address": "0x76D49E62B07e52A13b7FBB4602eD942f812c87e2"
+  },
+  {
+    "name": "PollingManagementGroup",
+    "contractName": "PollingManagementGroup.sol",
+    "address": "0x1e91A59aaC440D7ecA5EBf58d85903CdB0021812"
+  },
+  {
+    "name": "FtsoV2Implementation",
+    "contractName": "FtsoV2.sol",
+    "address": "0x51F615DD0876f1630E69f7434236A4f1e76c3D58"
+  },
+  {
+    "name": "SFlrCustomFeed",
+    "contractName": "SFlrCustomFeed.sol",
+    "address": "0xD1002F3820ad32145b868aD889eC7753E3944c8D"
+  },
+  {
+    "name": "USDTSwapper",
+    "contractName": "USDTSwapper.sol",
+    "address": "0xa33EebB9Da61095a8bE132B6AA5CaDF30D7BE947"
+  },
+  {
+    "name": "StXrpCustomFeed",
+    "contractName": "StXrpCustomFeed.sol",
+    "address": "0x69A25267E870D8DF434935583227a68a2Ce04208"
+  },
+  {
+    "name": "FdcVerificationImplementation",
+    "contractName": "FdcVerification.sol",
+    "address": "0xF7F0057B4c6564F56479fdbb2e934C78EC4E094b"
+  },
+  {
+    "name": "ChainlinkAdapterImplementation",
+    "contractName": "ChainlinkAdapter.sol",
+    "address": "0x61ce9eA92EF76Bc215ecAaf051F5D0fc1436A066"
+  },
+  {
+    "name": "ChainlinkAdapterFlr",
+    "contractName": "ChainlinkAdapterProxy.sol",
+    "address": "0xbF9D1474E817C94163Fc7cc7Da5B4543CdA76697"
+  },
+  {
+    "name": "ChainlinkAdapterXrp",
+    "contractName": "ChainlinkAdapterProxy.sol",
+    "address": "0xa14A1934cca2B74F6A9C25db4D59746A32d83821"
+  },
+  {
+    "name": "ChainlinkAdapterUsdt",
+    "contractName": "ChainlinkAdapterProxy.sol",
+    "address": "0x50Bc0b3C0028F4F6bF4e4E4536711B1A714FeD43"
+  },
+  {
+    "name": "ChainlinkAdapterUsdc",
+    "contractName": "ChainlinkAdapterProxy.sol",
+    "address": "0xCAdd50C4317eac6d2c125e5E52d8D00198205C47"
+  },
+  {
+    "name": "ChainlinkAdapterStXrp",
+    "contractName": "ChainlinkAdapterProxy.sol",
+    "address": "0x64e152B754c003B51D88Ebf0FA88C3DA39A0E7e0"
+  },
+  {
+    "name": "ChainlinkAdapterStFlr",
+    "contractName": "ChainlinkAdapterProxy.sol",
+    "address": "0x71ca43Df4FEe2F6cAD86AF4d51bF6E3E302C660E"
+  },
+  {
+    "name": "ChainlinkAdapterSFlr",
+    "contractName": "ChainlinkAdapterProxy.sol",
+    "address": "0x7335684a9b77b1f7aDEf007c95BD292351fAAFa7"
+  },
+  {
+    "name": "Create3Factory",
+    "contractName": "Create3Factory.sol",
+    "address": "0x51a24B38b2a5793F65258Fd37EE92706FadeFE96"
+  },
+  {
+    "name": "RelayImplementation",
+    "contractName": "Relay.sol",
+    "address": "0xd6595E3Bf808937055d7c22e5CeF4c7985715b23"
+  },
+  {
+    "name": "ForbiddenAddressListImplementation",
+    "contractName": "ForbiddenAddressList.sol",
+    "address": "0x1bA3aA8216134b0f4928f6598d21Aef6A8d52932"
+  },
+  {
+    "name": "ForbiddenAddressList",
+    "contractName": "ForbiddenAddressListProxy.sol",
+    "address": "0x0ec0892c78d08E4bA723fE1599eDb6ddBEcEf56F"
+  },
+  {
+    "name": "DiamondGovernanceFacet",
+    "contractName": "DiamondGovernanceFacet.sol",
+    "address": "0xb17091761E9912359AE374d6cA14be85871cD246"
+  },
+  {
+    "name": "DiamondLoupeFacet",
+    "contractName": "DiamondLoupeFacet.sol",
+    "address": "0xd45CA22B6AFd208C31207cD199088405aF6e2df2"
+  },
+  {
+    "name": "ExtensionManagerFacet",
+    "contractName": "ExtensionManagerFacet.sol",
+    "address": "0xB584479E7aCa774AAac579286FF79256788daa30"
+  },
+  {
+    "name": "InstructionsFacet",
+    "contractName": "InstructionsFacet.sol",
+    "address": "0x48Ac08ecB3Cc17298Eeb873215EF1a993aE77D20"
+  },
+  {
+    "name": "MachineManagerFacet",
+    "contractName": "MachineManagerFacet.sol",
+    "address": "0x6aFff7AA706862DCb5f8D61a5d52767FEc4eF31E"
+  },
+  {
+    "name": "VerificationFacet",
+    "contractName": "VerificationFacet.sol",
+    "address": "0x77282B2d595c9Cb1193Bad1C52A1a4545EF2ddaE"
+  },
+  {
+    "name": "OperationFeesFacet",
+    "contractName": "OperationFeesFacet.sol",
+    "address": "0x0D296abfF8B17763fb14ba7250a33Fc830dF44EC"
+  },
+  {
+    "name": "OwnerAllowlistFacet",
+    "contractName": "OwnerAllowlistFacet.sol",
+    "address": "0x553F9E1a052371Cef5505637926532Ad4BF49253"
+  },
+  {
+    "name": "WalletManagerFacet",
+    "contractName": "WalletManagerFacet.sol",
+    "address": "0xa0E5842e135b4DcC09C3c080bfA5C11e35190467"
+  },
+  {
+    "name": "WalletKeyManagerFacet",
+    "contractName": "WalletKeyManagerFacet.sol",
+    "address": "0x1CdC89513C097F772a590F96C431Db423837Bd5C"
+  },
+  {
+    "name": "WalletProjectManagerFacet",
+    "contractName": "WalletProjectManagerFacet.sol",
+    "address": "0x7e5F25F1223E9bfa26eBf0C7459d9936A8ab11C2"
+  },
+  {
+    "name": "WalletBackupManagerFacet",
+    "contractName": "WalletBackupManagerFacet.sol",
+    "address": "0x3b3c9420160AF93f717f211DF3d3135080A1DF58"
+  },
+  {
+    "name": "VrfFacet",
+    "contractName": "VrfFacet.sol",
+    "address": "0x92F182eEFee380E09328Bb5cec250c1E90cc297b"
+  },
+  {
+    "name": "ExternalAddressesFacet",
+    "contractName": "ExternalAddressesFacet.sol",
+    "address": "0xcA4A88948263C9c9208f3100A7BFE9d7Da249817"
+  },
+  {
+    "name": "ExtensionGovernanceFacet",
+    "contractName": "ExtensionGovernanceFacet.sol",
+    "address": "0x47865850C386414cc96a9f0C4DB2448ea67dE4Ff"
+  },
+  {
+    "name": "MachinePathManagerFacet",
+    "contractName": "MachinePathManagerFacet.sol",
+    "address": "0xCF176177271B1709739ad4870e711631769A76be"
+  },
+  {
+    "name": "WalletProjectPauseFacet",
+    "contractName": "WalletProjectPauseFacet.sol",
+    "address": "0xDeD4291B3cFDb6A05ac14c841df135B6CC094441"
+  },
+  {
+    "name": "MachineEmergencyPauseFacet",
+    "contractName": "MachineEmergencyPauseFacet.sol",
+    "address": "0x7F4f44F3be0BC6629601de7196df5a184D30fC6c"
+  },
+  {
+    "name": "FlareTeeManagerInit",
+    "contractName": "FlareTeeManagerInit.sol",
+    "address": "0x97326791Dc3149629a71865fee6A3F31F6978Def"
+  },
+  {
+    "name": "FlareTeeManager",
+    "contractName": "FlareTeeManager.sol",
+    "address": "0xa3dd37E9ca60aE51B4DA8B5eD349D0141CF59806"
+  },
+  {
+    "name": "Fdc2HubImplementation",
+    "contractName": "Fdc2Hub.sol",
+    "address": "0x5bb9b8988C25372829AcdD80B37cCd23585cB32e"
+  },
+  {
+    "name": "Fdc2Hub",
+    "contractName": "Fdc2HubProxy.sol",
+    "address": "0xD3a0AF4ACce3F816df1a45c1C6875Cb527bD8b63"
+  },
+  {
+    "name": "Fdc2RequestFeeConfigurationsImplementation",
+    "contractName": "Fdc2RequestFeeConfigurations.sol",
+    "address": "0x0980b2C1F1244b4975030C00cFfABf6637029707"
+  },
+  {
+    "name": "Fdc2RequestFeeConfigurations",
+    "contractName": "Fdc2RequestFeeConfigurationsProxy.sol",
+    "address": "0x99b0dCB82c8d8002D4e1afb025aeBE4d15f84e62"
+  },
+  {
+    "name": "Fdc2VerificationImplementation",
+    "contractName": "Fdc2Verification.sol",
+    "address": "0x8c4d51Ff3D6c9ba05476f7c4Fd65dDe85Bbd8E37"
+  },
+  {
+    "name": "Fdc2Verification",
+    "contractName": "Fdc2VerificationProxy.sol",
+    "address": "0x0d6c6E9f1197D18Fd6c74c6B23df21982294B52E"
+  },
+  {
+    "name": "VrfVerifier",
+    "contractName": "VrfVerifier.sol",
+    "address": "0x63Fb4E693BFe708cc859E3617295f40EA1751c8C"
   }
 ]
