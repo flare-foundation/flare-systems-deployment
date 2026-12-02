@@ -22,7 +22,6 @@ log_queries = false
 
 [logger]
 level = "${LOG_LEVEL}"
-console = true
 
 # credentials for signer
 # NOTE: the key itself is passed as PRIVATE_KEY env var, see docker-compose.yaml

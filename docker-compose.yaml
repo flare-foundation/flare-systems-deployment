@@ -25,7 +25,7 @@ services:
 
   c-chain-indexer:
     <<: *restart-policy
-    image: ghcr.io/flare-foundation/flare-system-c-chain-indexer:v2.1.0@sha256:c5f2e15b03c74bfe4d6c6c5c89a082655f6ae8b8e4fa7381029c2d48ad8bcdee
+    image: ghcr.io/flare-foundation/flare-system-c-chain-indexer:v2.1.1@sha256:84f6de7a0bf6df8a4be52f5b168329c525402f7e64cceae4aaac832d97f8e804
     profiles: [fsp, ftso, fdc, tee]
     environment:
       # db
@@ -115,7 +115,7 @@ services:
 
   tee-relay-client:
     <<: *restart-policy
-    image: ghcr.io/flare-foundation/tee-relay-client:v0.0.5@sha256:c1983209df26b3ad9c8584dbea64d78e777470ba8a47dab2253b24feb3edf3a1
+    image: ghcr.io/flare-foundation/tee-relay-client:v0.1.0@sha256:7fc873c230e46b7623e1165b66ba16faff65f26574b3abaf61dcc30ba46355ed
     profiles: [tee]
     environment:
       PRIVATE_KEY: ${SIGNING_PK}

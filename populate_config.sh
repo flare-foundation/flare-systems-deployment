@@ -236,7 +236,6 @@ main() {
     export FAST_UPDATE_INCENTIVE_MANAGER
     FDC_HUB=$(get_address_by_name "FdcHub")
     export FDC_HUB
-    # not deployed on every network, log collection is skipped when empty
     FLARE_TEE_MANAGER=$(get_address_by_name "FlareTeeManager")
     export FLARE_TEE_MANAGER
 

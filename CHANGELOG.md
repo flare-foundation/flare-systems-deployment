@@ -6,6 +6,35 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+# \[Unreleased\]
+
+### Added
+
+- Flare Confidential Compute (FCC) on Flare: `config/flare/contracts.json` lists
+  `FlareTeeManager`, so the `tee` profile runs the tee-relay-client on Flare.
+
+### Changed
+
+- bumped c-chain-indexer to v2.1.1, which collects the FCC events on Flare.
+- bumped tee-relay-client to v0.1.0. It pairs with fcc-node and fcc-proxy
+  v0.1.0, and declines an FDC2 instruction it cannot verify instead of dropping
+  it.
+- removed the `console` key from the tee-relay-client logger config. The client
+  ignores it since v0.0.6 and logs to standard output only.
+- `config/flare/contracts.json` follows the current Flare deployment record.
+  Apart from `FlareTeeManager`, the addresses the generated configs use are
+  unchanged.
+
+### Upgrading
+
+- `./populate_config.sh` is required: the tee-relay-client config changes.
+- to take part in FCC on Flare, add `tee` to `COMPOSE_PROFILES` and set
+  `TEE_TEEAVAILABILITYCHECK_URL` and `TEE_TEEAVAILABILITYCHECK_API_KEY` in
+  `.env` to your Flare FDC2 TEE verifier from fdc-suite-deployment. Flare serves
+  the `TeeAvailabilityCheck` type only, so leave the `XRP_PMW*` variables unset;
+  `populate_config.sh` warns that those types were not generated, which is
+  expected.
+
 # \[[v1.10.0](https://github.com/flare-foundation/flare-systems-deployment/tree/v1.10.0)\] - 2026-11-16
 
 ### Changed
