@@ -15,6 +15,7 @@ and this project adheres to
 
 ### Changed
 
+- bumped c-chain-indexer to v2.1.1, which collects the FCC events on Flare.
 - bumped tee-relay-client to v0.1.0. It pairs with fcc-node and fcc-proxy
   v0.1.0, and declines an FDC2 instruction it cannot verify instead of dropping
   it.

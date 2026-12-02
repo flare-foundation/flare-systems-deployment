@@ -25,7 +25,7 @@ services:
 
   c-chain-indexer:
     <<: *restart-policy
-    image: ghcr.io/flare-foundation/flare-system-c-chain-indexer:v2.1.0@sha256:c5f2e15b03c74bfe4d6c6c5c89a082655f6ae8b8e4fa7381029c2d48ad8bcdee
+    image: ghcr.io/flare-foundation/flare-system-c-chain-indexer:v2.1.1@sha256:84f6de7a0bf6df8a4be52f5b168329c525402f7e64cceae4aaac832d97f8e804
     profiles: [fsp, ftso, fdc, tee]
     environment:
       # db
